@@ -40,17 +40,17 @@ YHWH (Old Testament God, Senior Software Developer)
 
 | Organization | GitHub profile | Website |
 | --- | --- | --- |
-| Logos Demos | [logos-demos](https://github.com/logos-demos) | [logos-demos.github.io](https://logos-demos.github.io/) |
-| Shower Shoes | [shower-shoes](https://github.com/shower-shoes) | [shower-shoes.github.io](https://shower-shoes.github.io/) |
-| The Old Books | [the-old-books](https://github.com/the-old-books) | [the-old-books.github.io](https://the-old-books.github.io/) |
-| The Third Mountain | [the-third-mountain](https://github.com/the-third-mountain) | [the-third-mountain.github.io](https://the-third-mountain.github.io/) |
-| LD | [thedynamiclinker](https://github.com/thedynamiclinker) | [thedynamiclinker.github.io](https://thedynamiclinker.github.io/) |
-| Worse is Better | [worse-is-better](https://github.com/worse-is-better) | [worse-is-better.github.io](https://worse-is-better.github.io/) |
+| Logos Demos | [logos-demos](https://github.com/logos-demos) | [the-book-of-we.org](https://the-book-of-we.org/) |
+| Shower Shoes | [shower-shoes](https://github.com/shower-shoes) | [new-human-school.org](https://new-human-school.org/) |
+| The Old Books | [the-old-books](https://github.com/the-old-books) | [old-world-books.org](https://old-world-books.org/) |
+| The Third Mountain | [the-third-mountain](https://github.com/the-third-mountain) | [new-human-shell.org](https://new-human-shell.org/) |
+| LD | [thedynamiclinker](https://github.com/thedynamiclinker) | [thedynamiclinker.com](https://thedynamiclinker.com/) |
+| Worse is Better | [worse-is-better](https://github.com/worse-is-better) | [old-world-code.org](https://old-world-code.org/) |
 | YHWH's Sacred Landfill | [yhwhs-sacred-landfill](https://github.com/yhwhs-sacred-landfill) | [yhwhs-sacred-landfill.github.io](https://yhwhs-sacred-landfill.github.io/) |
 
-[Visit the Root Enterprise website](https://the-root-enterprise.github.io/).
+[Visit the Root Enterprise website](https://thedynamiclinker.com/).
 
 # Repositories
 
 - [.github](https://github.com/the-root-enterprise/.github) — The public organization profile and repository catalog.
-- [the-root-enterprise.github.io](https://github.com/the-root-enterprise/the-root-enterprise.github.io) — Source for the [organization website](https://the-root-enterprise.github.io/).
+- [the-book-of-us.org](https://the-book-of-us.org/) · [Website source](https://github.com/thedynamiclinker/the-book-of-us.org) · [GitHub Pages repository](https://github.com/the-root-enterprise/the-root-enterprise.github.io)
