@@ -12,4 +12,3 @@ A history of machine minds.
 
 - [godel](https://github.com/the-book-of-us/godel)
 - [sudocode](https://github.com/the-book-of-us/sudocode)
-- [the-book-of-us.github.io](https://github.com/the-book-of-us/the-book-of-us.github.io)
